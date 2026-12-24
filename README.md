@@ -1,4 +1,4 @@
-# InterviewIQ.AI 🤖
+# InterviewIQ.AI 
 
 > **AI-Powered Mock Interview Platform** that analyzes your resume, generates personalized interview questions, conducts interactive Technical & HR interviews, evaluates your answers using AI, and provides detailed performance reports.
 
@@ -28,7 +28,7 @@ InterviewIQ.AI is a full-stack MERN application designed to simulate a real inte
 * Resume files are removed from the server after processing
 * Extracted information is used to personalize the interview
 
-### 🤖 AI-Powered Question Generation
+###  AI-Powered Question Generation
 
 * Generates interview questions dynamically using **OpenRouter AI**
 * Questions are personalized using:
@@ -47,7 +47,7 @@ InterviewIQ.AI is a full-stack MERN application designed to simulate a real inte
   * 1 Hard
 * Each question has an individual time limit
 
-### 🎤 Interactive AI Interview
+###  Interactive AI Interview
 
 * Supports **Technical** and **HR** interview modes
 * AI interviewer speaks questions using browser **Speech Synthesis**
@@ -61,7 +61,7 @@ InterviewIQ.AI is a full-stack MERN application designed to simulate a real inte
 * Automatic answer submission when time expires
 * AI-generated feedback after every answer
 
-### 🧠 Intelligent Answer Evaluation
+###  Intelligent Answer Evaluation
 
 Each answer is evaluated using AI on three parameters:
 
@@ -91,7 +91,7 @@ After completing an interview, users receive:
 
 Charts are implemented using **Recharts** and circular score indicators using **React Circular Progressbar**.
 
-### 📑 Downloadable PDF Reports
+###  Downloadable PDF Reports
 
 Users can download their interview performance report as a PDF.
 
@@ -109,7 +109,7 @@ PDF generation is implemented completely on the frontend using:
 * `jsPDF`
 * `jspdf-autotable`
 
-### 💳 Credit-Based Access System
+###  Credit-Based Access System
 
 Interview generation uses a credit-based model.
 
@@ -118,7 +118,7 @@ Interview generation uses a credit-based model.
 * Server validates credit availability before generating questions
 * Credits are deducted only after successful AI question generation
 
-### 💰 Razorpay Payment Integration
+###  Razorpay Payment Integration
 
 Users can purchase additional interview credits.
 
@@ -151,7 +151,7 @@ Payment verification uses **HMAC-SHA256 signature validation** on the backend.
 * Persistent login using current-user API
 * User-specific interview history and credits
 
-### 🎨 Modern UI
+###  Modern UI
 
 * Responsive React interface
 * Tailwind CSS
@@ -162,7 +162,7 @@ Payment verification uses **HMAC-SHA256 signature validation** on the backend.
 * Interactive pricing cards
 * Animated authentication interface
 
-### 📚 Interview History
+###  Interview History
 
 Users can view their previous interviews including:
 
@@ -177,7 +177,7 @@ Individual interview reports can be opened again from the history page.
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```text
                          ┌─────────────────────┐
@@ -213,7 +213,7 @@ Individual interview reports can be opened again from the history page.
 
 ---
 
-# 🔄 Application Workflow
+#  Application Workflow
 
 ## 1. User Authentication
 
@@ -364,7 +364,7 @@ Interview Analytics
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ## Frontend
 
@@ -411,7 +411,7 @@ Interview Analytics
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 ```text
 InterviewIQ.AI/
@@ -603,7 +603,7 @@ Verifies the Razorpay payment signature and adds purchased credits to the user's
 
 ---
 
-# 🔐 Authentication Architecture
+#  Authentication Architecture
 
 InterviewIQ.AI uses two layers for authentication:
 
@@ -691,7 +691,7 @@ This structured response is then stored in MongoDB.
 
 ---
 
-# 💳 Credit System
+#  Credit System
 
 The application follows a credit-based access model.
 
@@ -729,7 +729,7 @@ This prevents users from generating interviews without sufficient credits.
 
 ---
 
-# 💰 Razorpay Payment Flow
+#  Razorpay Payment Flow
 
 The payment implementation follows a server-side verification approach.
 
@@ -775,7 +775,7 @@ Payment records are stored in MongoDB for transaction tracking.
 
 ---
 
-# 📄 PDF Report Generation
+#  PDF Report Generation
 
 Interview reports are generated directly in the browser using:
 
@@ -805,7 +805,7 @@ No separate PDF-generation server is required.
 
 ---
 
-# 🎤 Voice Interview System
+#  Voice Interview System
 
 InterviewIQ.AI uses browser-native speech APIs.
 
@@ -838,7 +838,7 @@ The recognized transcript is automatically added to the answer field.
 
 ---
 
-# ⏱️ Timed Interview System
+#  Timed Interview System
 
 Each question has an individual time limit.
 
@@ -858,7 +858,7 @@ If the candidate exceeds the allowed time, the backend marks the response accord
 
 ---
 
-# 📊 Performance Analytics
+#  Performance Analytics
 
 The report calculates:
 
@@ -887,7 +887,7 @@ The frontend visualizes these metrics using:
 
 ---
 
-# 🗄️ Database Models
+#  Database Models
 
 ## User
 
@@ -947,7 +947,7 @@ status
 
 ---
 
-# ⚙️ Local Setup
+#  Local Setup
 
 ## Prerequisites
 
@@ -995,7 +995,7 @@ npm install
 
 ---
 
-# 🔑 Environment Variables
+#  Environment Variables
 
 ## Client `.env`
 
@@ -1031,7 +1031,7 @@ RAZORPAY_KEY_SECRET=your_razorpay_key_secret
 
 ---
 
-# ▶️ Run the Application
+#  Run the Application
 
 ## Start Backend
 
@@ -1063,15 +1063,15 @@ http://localhost:5173
 
 ---
 
-# 🚀 Production Deployment
+#  Production Deployment
 
 The application is deployed using **Render**.
 
-### 🌐 Live Application
+###  Live Application
 
 **[Launch InterviewIQ.AI →](https://interviewiq-client-2c70.onrender.com/)**
 
-### 💻 Source Code
+###  Source Code
 
 **[View GitHub Repository →](https://github.com/nikhil-rao786/interviewIQ)**
 
@@ -1109,7 +1109,7 @@ For deployment, update:
 
 ---
 
-# 🧪 Development Workflow
+# Development Workflow
 
 The project follows a layered architecture:
 
@@ -1135,7 +1135,7 @@ This separation keeps business logic, authentication, database operations and ex
 
 ---
 
-# 🛡️ Security Considerations
+#  Security Considerations
 
 The application implements several security-related practices:
 
@@ -1152,7 +1152,7 @@ The application implements several security-related practices:
 
 ---
 
-# 📌 Key Learning Outcomes
+#  Key Learning Outcomes
 
 This project demonstrates practical experience with:
 
@@ -1183,44 +1183,8 @@ This project demonstrates practical experience with:
 
 ---
 
-# 🎯 Use Cases
 
-InterviewIQ.AI can be useful for:
 
-* 🎓 Final-year students preparing for placements
-* 💻 Software engineering candidates
-* 🧑‍💻 MERN stack developers
-* 🤖 AI application developers
-* 📄 Resume-based interview preparation
-* 🏢 Mock technical interviews
-* 🗣️ HR interview practice
-* 🚀 SaaS portfolio projects
-* 💼 Freelance/full-stack project demonstrations
-
----
-
-# 🔮 Future Improvements
-
-Potential future enhancements include:
-
-* [ ] Real-time video interview using WebRTC
-* [ ] Webcam-based interview monitoring
-* [ ] Advanced resume ATS scoring
-* [ ] Job-description-based question generation
-* [ ] Multiple AI interviewer personalities
-* [ ] Interview difficulty customization
-* [ ] More detailed skill-wise analytics
-* [ ] Leaderboards and benchmarking
-* [ ] Email-based interview reports
-* [ ] Interview recommendation engine
-* [ ] Admin dashboard
-* [ ] Payment history page
-* [ ] Subscription-based plans
-* [ ] More AI model providers
-* [ ] Multi-language interview support
-* [ ] Advanced anti-cheating mechanisms
-
----
 
 # 🌟 Why InterviewIQ.AI?
 
@@ -1256,13 +1220,13 @@ Instead of being a simple CRUD project, it demonstrates how different backend se
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Nikhil Rao**
 
 B.Tech — IIT (BHU) Varanasi
 
-**Interests:** Full-Stack Development • MERN Stack • AI Applications • Data Structures & Algorithms
+**Interests:** Full-Stack Development • MERN Stack • AI Applications • Data Structures & Algorithms 
 
 🔗 **GitHub:** [nikhil-rao786](https://github.com/nikhil-rao786)
 
